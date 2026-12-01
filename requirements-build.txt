@@ -54,9 +54,9 @@ pywin32-ctypes==0.2.3 \
 
 # pyinstaller-hooks-contrib (source: sdist + py3-none-any wheel)
 # Transitive dependency for PyInstaller hooks
-pyinstaller-hooks-contrib==2026.9 \
-    --hash=sha256:2748767901acb5cecd1304652b6c7add5bffcff1d71d01207fe24a5d42942a56 \
-    --hash=sha256:fb3e67dd64122561724c48ad0366ac9e8c16e638b63bf7d85de03bf3fdbf06c3
+pyinstaller-hooks-contrib==2026.10 \
+    --hash=sha256:7e906c659522e592a1680f30f709ffb6333277141a695926aa7190592205c5e3 \
+    --hash=sha256:dfc3cde20a7ce6c92e803016e66eed4b7050467e2c5f886a3745d89b258c6d6d
 
 # setuptools (source: sdist + py3-none-any wheel)
 # Required by PyInstaller (>=42.0.0)
@@ -66,15 +66,15 @@ setuptools==84.2.1 \
 
 # packaging (source: sdist + py3-none-any wheel)
 # Required by PyInstaller (>=22.0)
-packaging==26.3 \
-    --hash=sha256:94edc256424af38762eb31306eed28beb9f0efc50a8837492c9d6fd6004aed79 \
-    --hash=sha256:d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c
+packaging==26.4 \
+    --hash=sha256:81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2 \
+    --hash=sha256:c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a
 
 # certifi (source: sdist + py3-none-any wheel)
 # Runtime dependency, bundled into the binary. A frozen app ships libssl but
 # not the CA store it was built against, so HTTPS (the GitHub update check)
 # fails with CERTIFICATE_VERIFY_FAILED on machines that lack the build host's
 # certificate path. certifi supplies those certificates explicitly.
-certifi==2026.10.23 \
-    --hash=sha256:a9895e6e2758b371e0545e321a3a8fd1fcfd9829ada8824a936dfb16aaaf36cd \
-    --hash=sha256:e9b54de76e530bb6cf0ccd036787103acb58fd42ba930ea8bf948ddbaa2f61d1
+certifi==2026.11.20 \
+    --hash=sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f \
+    --hash=sha256:af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e
