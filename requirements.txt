@@ -22,7 +22,7 @@ altgraph==0.17.5
 
 # pyinstaller-hooks-contrib (source: py3-none-any wheel)
 # Transitive dependency for PyInstaller hooks
-pyinstaller-hooks-contrib==2026.9
+pyinstaller-hooks-contrib==2026.10
 
 # setuptools (source: py3-none-any wheel)
 # Required by PyInstaller (>=42.0.0)
@@ -30,11 +30,11 @@ setuptools==84.2.1
 
 # packaging (source: py3-none-any wheel)
 # Required by PyInstaller (>=22.0)
-packaging==26.3
+packaging==26.4
 
 # certifi (source: py3-none-any wheel)
 # Runtime dependency, bundled into the binary. A frozen app ships libssl but
 # not the CA store it was built against, so HTTPS (the GitHub update check)
 # fails with CERTIFICATE_VERIFY_FAILED on machines that lack the build host's
 # certificate path. certifi supplies those certificates explicitly.
-certifi==2026.10.23
+certifi==2026.11.20
